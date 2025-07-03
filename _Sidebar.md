@@ -12,8 +12,7 @@
 
 ## 🛠️ Development
 - [⚙️ Setup Guide](Development-Setup)
-- [🔌 Platform Integration](Platform-Integration)
-- [⌨️ TouchBar Dev](TouchBar-Development)
+
 - [🤝 Contributing](Contributing)
 
 ---
@@ -26,7 +25,12 @@
 ---
 
 ## 🔗 Quick Links
+- [🗺️ Mapa del Sitio](Sitemap)
 - [📥 Downloads](https://MKS2508.github.io/MKS-IPTV-App/download.html)
 - [📸 Screenshots](https://MKS2508.github.io/MKS-IPTV-App/screenshots.html)
 - [🐙 GitHub Repo](https://github.com/MKS2508/MKS-IPTV-App)
 - [🌐 Documentation Site](https://MKS2508.github.io/MKS-IPTV-App/)
+
+---
+
+{{< include _Footer.md >}}

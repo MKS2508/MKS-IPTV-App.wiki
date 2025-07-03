@@ -1,3 +1,56 @@
+<style>
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+    h1, h2, h3, h4, h5, h6 {
+        font-weight: 600;
+        color: #111;
+    }
+    a {
+        color: #0366d6;
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    code {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+        background-color: #f6f8fa;
+        padding: .2em .4em;
+        margin: 0;
+        font-size: 85%;
+        border-radius: 3px;
+    }
+    pre {
+        background-color: #f6f8fa;
+        padding: 16px;
+        overflow: auto;
+        line-height: 1.45;
+        border-radius: 3px;
+    }
+    pre code {
+        padding: 0;
+        margin: 0;
+        font-size: 100%;
+        background-color: transparent;
+        border: 0;
+    }
+    footer {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+        font-size: 12px;
+        color: #586069;
+    }
+</style>
+
+[Home](Home) > [Architecture](Architecture-Overview) > Download System
+
 # 📥 Download System
 
 Comprehensive guide to MKS-IPTV-App's advanced download management system with HTTP server integration.
@@ -700,3 +753,7 @@ actor MockDownloadManager: DownloadManagerProtocol {
 ---
 
 The Download System provides a comprehensive solution for managing large file downloads with streaming capabilities, conversion options, and robust error recovery mechanisms.
+
+---
+
+{{< include _Footer.md >}}

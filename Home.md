@@ -1,3 +1,54 @@
+<style>
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+    h1, h2, h3, h4, h5, h6 {
+        font-weight: 600;
+        color: #111;
+    }
+    a {
+        color: #0366d6;
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    code {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+        background-color: #f6f8fa;
+        padding: .2em .4em;
+        margin: 0;
+        font-size: 85%;
+        border-radius: 3px;
+    }
+    pre {
+        background-color: #f6f8fa;
+        padding: 16px;
+        overflow: auto;
+        line-height: 1.45;
+        border-radius: 3px;
+    }
+    pre code {
+        padding: 0;
+        margin: 0;
+        font-size: 100%;
+        background-color: transparent;
+        border: 0;
+    }
+    footer {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+        font-size: 12px;
+        color: #586069;
+    }
+</style>
+
 # 🏠 MKS-IPTV-App Developer Wiki
 
 Welcome to the **MKS-IPTV-App Developer Wiki** – your comprehensive technical resource for understanding, developing, and contributing to this native Apple ecosystem IPTV client.
@@ -24,28 +75,23 @@ This Wiki contains **deep technical documentation** that goes beyond the basic R
 
 ## 📚 Quick Navigation
 
-### 🏗️ **Architecture & Design**
-| Page | Description |
-|------|-------------|
-| [**Architecture Overview**](Architecture-Overview) | MVVM patterns, Actor concurrency, and system design |
-| [**API Documentation**](API-Documentation) | Complete reference for all public APIs |
-| [**StreamManager API**](StreamManager-API) | Deep dive into streaming architecture |
-| [**Download System**](Download-System) | HTTP server implementation and download management |
+-   🏗️ **Arquitectura y Diseño**
+    -   [**Visión General de la Arquitectura**](Architecture-Overview): Patrones MVVM, concurrencia de Actores y diseño del sistema.
+    -   [**Documentación de la API**](API-Documentation): Referencia completa de todas las APIs públicas.
+    -   [**API de StreamManager**](StreamManager-API): Inmersión profunda en la arquitectura de streaming.
+    -   [**Sistema de Descarga**](Download-System): Implementación del servidor HTTP y gestión de descargas.
 
-### 🛠️ **Development**
-| Page | Description |
-|------|-------------|
-| [**Development Setup**](Development-Setup) | Complete environment configuration for contributors |
-| [**Platform Integration**](Platform-Integration) | iOS, macOS, and tvOS specific implementations |
-| [**TouchBar Development**](TouchBar-Development) | macOS TouchBar integration guide |
-| [**Contributing Guidelines**](Contributing) | Technical contribution workflow and standards |
+-   🛠️ **Desarrollo**
+    -   [**Configuración del Entorno de Desarrollo**](Development-Setup): Guía completa para colaboradores.
+    -   [**Guía de Contribución**](Contributing): Flujo de trabajo y estándares técnicos.
 
-### 🔧 **Advanced Topics**
-| Page | Description |
-|------|-------------|
-| [**Troubleshooting**](Troubleshooting) | Advanced debugging and problem resolution |
-| [**FAQ**](FAQ) | Technical questions and implementation details |
-| [**Release Notes**](Release-Notes) | Detailed technical changelogs |
+-   🔧 **Temas Avanzados**
+    -   [**Resolución de Problemas**](Troubleshooting): Depuración avanzada y resolución de problemas.
+    -   [**Preguntas Frecuentes (FAQ)**](FAQ): Preguntas técnicas y detalles de implementación.
+    -   [**Notas de la Versión**](Release-Notes): Registros de cambios técnicos detallados.
+
+-   🗺️ **Mapa del Sitio**
+    -   [**Mapa del Sitio**](Sitemap): Lista jerárquica de todas las páginas de la wiki.
 
 ---
 
@@ -125,5 +171,9 @@ We welcome contributions! Before you start:
 
 <div align="center">
   <p><em>Built with ❤️ using Swift 6, SwiftUI, and modern concurrency patterns</em></p>
-  <p><strong>Last Updated:</strong> December 2024 | <strong>Version:</strong> v1.0-alpha</p>
+  <p><strong>Last Updated:</strong> July 2025 | <strong>Version:</strong> v1.0-alpha</p>
 </div>
+
+---
+
+{{< include _Footer.md >}}
